@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .pretty-btn {
+        padding: 12px 32px;
+        background: linear-gradient(90deg, #54ad2b, #c5dd3c);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(78, 84, 200, 0.15);
+        transition: background 0.3s, transform 0.2s;
+      }
+      .pretty-btn:hover {
+        background: linear-gradient(90deg, #c5dd3c, #54ad2b);
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <button class="pretty-btn" onclick="printNumbers(1, 5)">
+      Вивести числа
+    </button>
+    <script src="./script.js"></script>
+  </body>
+</html>
